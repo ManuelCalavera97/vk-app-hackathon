@@ -12,14 +12,14 @@
   "license": "MIT",
   "devDependencies": {
     "cross-env": "^5.2.0",
-    "eslint": "^5.9.0",
+    "eslint": "^9.32.0",
     "eslint-plugin-react": "^7.11.1",
     "react-hot-loader": "^4.3.4",
-    "react-scripts": "^1.1.4"
+    "react-scripts": "^5.0.1"
   },
   "dependencies": {
     "@vkontakte/icons": "^1.2.1",
-    "@vkontakte/vkui": "^2.14.1",
+    "@vkontakte/vkui": "^2.34.1",
     "@vkontakte/vkui-connect": "^1.1.2",
     "core-js": "^2.5.7",
     "prop-types": "^15.6.2",
