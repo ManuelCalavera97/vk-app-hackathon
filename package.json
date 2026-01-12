@@ -15,7 +15,7 @@
     "eslint": "^5.9.0",
     "eslint-plugin-react": "^7.11.1",
     "react-hot-loader": "^4.3.4",
-    "react-scripts": "^1.1.4"
+    "react-scripts": "^5.0.1"
   },
   "dependencies": {
     "@vkontakte/icons": "^1.2.1",
